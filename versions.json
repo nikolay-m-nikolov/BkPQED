@@ -1,0 +1,15 @@
+{
+  "project": "BkPQED web edition",
+  "currentVersion": "2026-08-25-1225",
+  "versions": [
+    {
+      "id": "2026-08-25-1225",
+      "label": "25.08.2026, 12:25",
+      "updated": "25.08.2026, 12:25",
+      "status": "current",
+      "entry": "index.html",
+      "pdf": "downloads/BkPQ_2026-11-04-edit0002.pdf"
+    }
+  ],
+  "packageRevision": "rev7-full-production"
+}

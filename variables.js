@@ -1,0 +1,5 @@
+const AUTHFNM = "ABCDEFGHIJKLMN";
+const AUTHNM = "ABCDEFGHIJKLMN";
+const AUTHST = "http://ABCDEFGHIJKLMN";
+const FILE00001 = "downloads/FILE00001";
+const FILE00002 = "downloads/FILE00002";
